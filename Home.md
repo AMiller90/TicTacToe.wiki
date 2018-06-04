@@ -18,3 +18,7 @@ Click one of the slots on the board to place a character there.
 <b>Win Conditions:</b>
 The game is over if all slots in a row, column or diagonal have the same characters in them
 from a given player.
+
+
+<b>Tie Conditions:</b>
+Every slot on the board is filled with a character and no winner was found.
