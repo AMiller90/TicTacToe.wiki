@@ -1,17 +1,17 @@
 <h1>Welcome To the Tic-Tac-Toe Wiki!</h1>
 
-Tic-Tac-Toe in Java. This program is a form of the original game but with extras.
+<b><I>Tic-Tac-Toe</b></I> in Java. This program is a form of the original game but with extras.<br>
 You can choose to play against an AI and you can also choose the size of the grid.
 
 <b>Gameplay:</b><br>
-Click on File->New Game to start a new game.<br>
-Click on File->Quit to exit the application.
+Click on <I>File->New Game</I> to start a new game.<br>
+Click on <I>File->Quit</I> to exit the application.
 
-You will be prompted to enter a number between 3 and 10 for the size of the grid.
+You will be prompted to enter a number between <I>3</I> and <I>10</I> for the size of the grid.
 
-After selection, you will be prompted with the character you which to use, X or O.
+After selection, you will be prompted with the character you which to use, <I>X</I> or <I>O</I>.
 
-Then you will choose whether to play against the AI or not. Choose Y or N accordingly.
+Then you will choose whether to play against the AI or not. Choose <I>Y</I> or <I>N</I> accordingly.
 
 Click one of the slots on the board to place a character there.
 
