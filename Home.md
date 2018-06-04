@@ -3,8 +3,8 @@
 Tic-Tac-Toe in Java. This program is a form of the original game but with extras.
 You can choose to play against an AI and you can also choose the size of the grid.
 
-<b>Gameplay:</b>
-Click on File->New Game to start a new game.
+<b>Gameplay:</b><br>
+Click on File->New Game to start a new game.<br>
 Click on File->Quit to exit the application.
 
 You will be prompted to enter a number between 3 and 10 for the size of the grid.
